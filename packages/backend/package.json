@@ -30,10 +30,10 @@
     "near-api-js": "^0.43.1"
   },
   "devDependencies": {
-    "eslint-config-standard": "^16.0.3",
+    "eslint-config-standard": "^17.1.0",
     "eslint-plugin-import": "^2.25.2",
     "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-promise": "^5.1.1",
+    "eslint-plugin-promise": "^7.3.0",
     "nodemon": "^2.0.14"
   }
 }
